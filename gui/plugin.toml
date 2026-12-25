@@ -1,0 +1,9 @@
+#:schema ../node_modules/@opencode/plugin/gui-experimental/plugin.schema.json
+id = "opencode-pet"
+name = "OpenCode Pet"
+version = "0.1.0"
+contract = "1.22"
+description = "在输入框上方养三只像素风小仓鼠"
+entry = "init.ts"
+authors = ["lbl"]
+license = "MIT"

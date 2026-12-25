@@ -1,0 +1,5 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  // 在 opencode-pet 项目目录里启动会话时，直接把本项目当作插件加载（开发调试用）。
+  "plugins": ["/Users/lbl/i/opencode-pet"],
+}

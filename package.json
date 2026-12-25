@@ -1,0 +1,23 @@
+{
+  "name": "opencode-pet",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "我的专属 OpenCode V2 宠物插件：在输入框上方养三只像素风小仓鼠",
+  "license": "MIT",
+  "exports": {
+    "./gui-experimental": "./gui/plugin.toml"
+  },
+  "files": [
+    "gui"
+  ],
+  "scripts": {
+    "preview": "bun scripts/preview.ts",
+    "typecheck": "tsc -p gui/tsconfig.json",
+    "test": "bun test"
+  },
+  "devDependencies": {
+    "@opencode/plugin": "2.6.7",
+    "typescript": "^5.9.3"
+  }
+}
